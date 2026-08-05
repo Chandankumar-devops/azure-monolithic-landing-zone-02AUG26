@@ -29,7 +29,7 @@ module "public_ip" {
 }
 
 module "virtual_machine" {
-  depends_on = [module.public_ip , module.subnet]
+  depends_on = [module.public_ip, module.subnet]
   source     = "../../Modules/azurerm_linux_virtual_machine"
   vm         = var.linux_vm
 }

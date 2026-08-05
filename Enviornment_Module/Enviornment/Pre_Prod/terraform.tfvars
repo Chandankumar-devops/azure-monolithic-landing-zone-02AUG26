@@ -4,8 +4,13 @@ RGS = {
     location = "centralindia"
   }
 
-    rg2 = {
+  rg2 = {
     name     = "rg_humana"
+    location = "centralindia"
+  }
+
+  rg3 = {
+    name     = "rg_rumana"
     location = "centralindia"
   }
 }
@@ -89,7 +94,7 @@ linux_vm = {
     vm_size             = "Standard_B2s"
     admin_username      = "roman"
     admin_password      = "roman@123"
-    
+
   }
 }
 
