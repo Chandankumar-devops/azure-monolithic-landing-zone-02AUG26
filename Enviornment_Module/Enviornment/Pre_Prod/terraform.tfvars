@@ -3,6 +3,10 @@ RGS = {
     name     = "rg_lab"
     location = "centralindia"
   }
+    rg2 = {
+    name     = "rg_testbud"
+    location = "centralindia"
+  }
 }
 
 STG = {
